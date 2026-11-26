@@ -1,221 +1,359 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portofolio Arzyki Marvel Utomo, siswa SMK Krian 1 jurusan Pengembangan Perangkat Lunak dan Gim yang tertarik pada pengembangan web.">
     <title>Arzyki Marvel Portofolio</title>
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="extras.css">
     <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
 </head>
 <body>
 
     <!-- Header / Navigasi Utama -->
     <header class="header">
-        <a href="#" class="logo">Arzyki.</a>
-        <i class='bx bx-menu' id="menu-icon"></i>
+        <a href="#home" class="logo">Arzyki.</a>
+        <i class='bx bx-menu' id="menu-icon" aria-label="Buka menu"></i>
 
         <nav class="navbar">
-            <a href="#home" class="active">Home</a>
-            <a href="#about">About</a>
-            <a href="#services">Services</a>
-            <a href="#portfolio">Portfolio</a>
-            <a href="#contact">Contact</a>
-            <button class="btnLogin-popup">Login</button>
+            <a href="#home" class="active">Beranda</a>
+            <a href="#about">Tentang</a>
+            <a href="#education">Pendidikan</a>
+            <a href="#services">Layanan</a>
+            <a href="#skills">Keahlian</a>
+            <a href="#portfolio">Proyek</a>
+            <a href="#certificates">Sertifikat</a>
+            <a href="#contact">Kontak</a>
+            <button class="btnLogin-popup">Masuk</button>
         </nav>
     </header>
 
-    <!-- Halaman Utama Portofolio -->
+    <!-- Halaman Utama -->
     <section class="home" id="home">
         <div class="home-content">
-            <h1>Hi, I'm Arzyki Marvel </h1>
-            <h3>Student from SMK Krian 1</h3>
-            <p>I Am a <strong>Software Engineering</strong> Student at SMK Krian 1 who is interested in web development and programming. I enjoy learning new technologies and creating usefull digital projects.</p>
-            
+            <h1>Halo, saya Arzyki Marvel</h1>
+            <h3>Siswa SMK Krian 1</h3>
+            <p>Saya siswa jurusan <strong>Pengembangan Perangkat Lunak dan Gim (PPLG)</strong> di SMK Krian 1 yang tertarik pada pengembangan web dan pemrograman. Saya senang mempelajari teknologi baru dan membuat proyek digital yang bermanfaat.</p>
+
             <div class="btn-box">
-                <a href="#">Hire Me</a>
-                <a href="#">Let's Talk</a>
+                <a href="mailto:tacullarr@gmail.com">Hubungi Saya</a>
+                <a href="#portfolio">Lihat Proyek</a>
             </div>
 
             <div class="home-sci">
-                <a href="mailto:tacullarr@gmail.com"><i class='bx bxl-gmail'></i></a>
-                <a href="https://wa.me/6285648684896"><i class='bx bxl-whatsapp'></i></a>
-                <a href="https://www.linkedin.com/in/arzyki-marvel-utomo"><i class='bx bxl-linkedin'></i></a>
+                <a href="mailto:tacullarr@gmail.com" aria-label="Email"><i class='bx bxl-gmail'></i></a>
+                <a href="https://wa.me/6285648684896" target="_blank" rel="noopener" aria-label="WhatsApp"><i class='bx bxl-whatsapp'></i></a>
+                <a href="https://www.linkedin.com/in/arzyki-marvel-utomo" target="_blank" rel="noopener" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                <a href="https://www.instagram.com/arzykimarvel" target="_blank" rel="noopener" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+                <a href="https://arzykimarvelutomo.wordpress.com" target="_blank" rel="noopener" aria-label="WordPress"><i class='bx bxl-wordpress'></i></a>
             </div>
         </div>
 
-        <!-- Tambahkan container foto di sini -->
         <div class="home-img">
-            <img src="foto.png" alt="Arzyki Marvel">
+            <img src="foto.png" alt="Arzyki Marvel mengenakan seragam sekolah">
         </div>
     </section>
 
-
-    <!-- Section About -->
+    <!-- Tentang -->
     <section class="about" id="about">
-        <h2 class="heading">About <span>Me</span></h2>
+        <h2 class="heading">Tentang <span>Saya</span></h2>
         <div class="about-content">
-            <p>I am a Software Engineering Student at SMK Krian 1 who is interested in web development and programming. I enjoy learning new technologies and creating usefull digital projects.</p>
-            <a href="#" class="btn">Read More</a>
+            <p>Saya siswa jurusan Pengembangan Perangkat Lunak dan Gim di SMK Krian 1 yang tertarik pada pengembangan web dan pemrograman. Saya senang mempelajari teknologi baru dan membuat proyek digital yang bermanfaat. Saya sudah menyelesaikan kursus Web Development dan Python Developer di Sololearn.</p>
+            <div class="about-actions">
+                <!-- CV masih segera hadir. Nanti ganti dengan: <a href="cv-arzyki.pdf" class="btn" download>Unduh CV</a> -->
+                <span class="btn btn-disabled" role="button" aria-disabled="true" title="CV akan segera tersedia">Unduh CV <span class="badge-soon">Segera Hadir</span></span>
+                <a href="#certificates" class="btn btn-outline">Lihat Sertifikat</a>
+            </div>
         </div>
     </section>
 
-    <!-- Section Services -->
+    <!-- Pendidikan -->
+    <section class="education" id="education">
+        <h2 class="heading">Latar <span>Pendidikan</span></h2>
+        <div class="education-container">
+            <article class="education-card">
+                <div class="education-icon"><i class='bx bxs-graduation'></i></div>
+                <div class="education-info">
+                    <h3>SMK Krian 1</h3>
+                    <p class="education-major">Pengembangan Perangkat Lunak dan Gim (PPLG)</p>
+                    <p>Mempelajari dasar pemrograman, pengembangan web, dan pembuatan perangkat lunak melalui praktik dan proyek langsung di sekolah.</p>
+                    <span class="education-status">Sedang menempuh pendidikan</span>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Layanan -->
     <section class="services" id="services">
-        <h2 class="heading">My <span>Services</span></h2>
+        <h2 class="heading">Layanan <span>Saya</span></h2>
         <div class="services-container">
             <div class="services-box">
                 <i class='bx bx-code-alt'></i>
-                <h3>Web Development</h3>
-                <p>Membangun website responsif dan modern.</p>
+                <h3>Pengembangan Web</h3>
+                <p>Membangun website yang responsif dan modern.</p>
             </div>
             <div class="services-box">
                 <i class='bx bxs-paint'></i>
-                <h3>UI/UX Design</h3>
-                <p>Desain antarmuka yang ramah pengguna dan estetis.</p>
+                <h3>Desain UI/UX</h3>
+                <p>Desain antarmuka yang ramah pengguna dan enak dilihat.</p>
             </div>
         </div>
     </section>
 
-    <!-- Section Portfolio -->
-<section class="portfolio" id="portfolio">
-    <h2 class="heading">Latest <span>Projects</span></h2>
-    <div class="portfolio-container">
+    <!-- Keahlian -->
+    <section class="skills" id="skills">
+        <h2 class="heading">Keahlian <span>Saya</span></h2>
+        <div class="skills-container">
 
-        <!-- Project 1: Kangkung -->
-        <div class="portfolio-box">
-            <div class="portfolio-img-wrapper">
-                <img src="kangkung.png" alt="Project 1">
-            </div>
-            <div class="portfolio-layer">
-                <h4>Menanam Kangkung: Solusi Ketahanan Pangan</h4>
-                <p class="portfolio-desc">Proyek penanaman kangkung dalam mata pelajaran Pengembangan Perangkat Lunak dan Gim (PPLG) ini menjadi langkah nyata dalam menghubungkan dunia vokasi dengan ketahanan pangan...</p>
-                <a href="javascript:void(0)" class="open-detail" data-project-id="1"><i class='bx bx-link-external'></i></a>
-            </div>
+            <article class="skill-card level-2">
+                <i class='bx bxl-html5'></i>
+                <h3>HTML &amp; CSS</h3>
+                <p>Menyusun halaman web yang rapi, responsif, dan sesuai desain.</p>
+                <div class="skill-level" role="img" aria-label="Tingkat HTML dan CSS: Menengah">
+                    <div class="skill-level-label"><span>Tingkat</span><strong>Menengah</strong></div>
+                    <div class="skill-meter"><span></span><span></span><span></span></div>
+                    <div class="skill-scale"><span>Dasar</span><span>Menengah</span><span>Mahir</span></div>
+                </div>
+            </article>
+
+            <article class="skill-card level-1">
+                <i class='bx bxl-javascript'></i>
+                <h3>JavaScript</h3>
+                <p>Membuat interaksi dasar pada halaman web, seperti popup dan menu.</p>
+                <div class="skill-level" role="img" aria-label="Tingkat JavaScript: Dasar">
+                    <div class="skill-level-label"><span>Tingkat</span><strong>Dasar</strong></div>
+                    <div class="skill-meter"><span></span><span></span><span></span></div>
+                    <div class="skill-scale"><span>Dasar</span><span>Menengah</span><span>Mahir</span></div>
+                </div>
+            </article>
+
+            <article class="skill-card level-1">
+                <i class='bx bxl-python'></i>
+                <h3>Python</h3>
+                <p>Memahami dasar pemrograman Python dan logika program.</p>
+                <div class="skill-level" role="img" aria-label="Tingkat Python: Dasar">
+                    <div class="skill-level-label"><span>Tingkat</span><strong>Dasar</strong></div>
+                    <div class="skill-meter"><span></span><span></span><span></span></div>
+                    <div class="skill-scale"><span>Dasar</span><span>Menengah</span><span>Mahir</span></div>
+                </div>
+            </article>
+
+            <article class="skill-card level-2">
+                <i class='bx bxs-paint'></i>
+                <h3>UI/UX Interface</h3>
+                <p>Merancang tampilan antarmuka yang mudah dipakai dan nyaman dilihat.</p>
+                <div class="skill-level" role="img" aria-label="Tingkat UI/UX: Menengah">
+                    <div class="skill-level-label"><span>Tingkat</span><strong>Menengah</strong></div>
+                    <div class="skill-meter"><span></span><span></span><span></span></div>
+                    <div class="skill-scale"><span>Dasar</span><span>Menengah</span><span>Mahir</span></div>
+                </div>
+            </article>
+
         </div>
+    </section>
 
-        <!-- Project 2 Web -->
-        <div class="portfolio-box">
-            <div class="portfolio-img-wrapper">
-                <img src="web.png" alt="Project 2">
+    <!-- Proyek -->
+    <section class="portfolio" id="portfolio">
+        <h2 class="heading">Proyek <span>Terbaru</span></h2>
+        <div class="portfolio-container">
+
+            <div class="portfolio-box">
+                <div class="portfolio-img-wrapper">
+                    <img src="kangkung.png" alt="Proyek menanam kangkung" loading="lazy">
+                </div>
+                <div class="portfolio-layer">
+                    <h4>Menanam Kangkung: Solusi Ketahanan Pangan</h4>
+                    <p class="portfolio-desc">Proyek penanaman kangkung dalam mata pelajaran Pengembangan Perangkat Lunak dan Gim (PPLG) ini menjadi langkah nyata dalam menghubungkan dunia vokasi dengan ketahanan pangan...</p>
+                    <a href="javascript:void(0)" class="open-detail" data-project-id="1" aria-label="Buka detail proyek"><i class='bx bx-link-external'></i></a>
+                </div>
             </div>
-            <div class="portfolio-layer">
-                <h4>Membuat Web Portfolio Interaktif</h4>
-                <p class="portfolio-desc">Pembuatan website portofolio interaktif menggunakan HTML, CSS, dan JavaScript modern di SMK Krian 1. Proyek ini dirancang untuk menampilkan kemampuan dan karya...</p>
-                <a href="javascript:void(0)" class="open-detail" data-project-id="2"><i class='bx bx-link-external'></i></a>
+
+            <div class="portfolio-box">
+                <div class="portfolio-img-wrapper">
+                    <img src="web.png" alt="Proyek web portofolio interaktif" loading="lazy">
+                </div>
+                <div class="portfolio-layer">
+                    <h4>Membuat Web Portfolio Interaktif</h4>
+                    <p class="portfolio-desc">Pembuatan website portofolio interaktif menggunakan HTML, CSS, dan JavaScript modern di SMK Krian 1. Proyek ini dirancang untuk menampilkan kemampuan dan karya...</p>
+                    <a href="javascript:void(0)" class="open-detail" data-project-id="2" aria-label="Buka detail proyek"><i class='bx bx-link-external'></i></a>
+                </div>
             </div>
+
+            <div class="portfolio-box">
+                <div class="portfolio-img-wrapper">
+                    <img src="tanaman_herbal.jpg" alt="Tanaman herbal dalam pot tanah liat" loading="lazy">
+                </div>
+                <div class="portfolio-layer">
+                    <h4>Penanaman Tanaman Herbal (PPLG)</h4>
+                    <p class="portfolio-desc">Proyek penanaman tanaman herbal ini merupakan dokumentasi praktis mengenai proses penanaman dan pemeliharaan tanaman herbal secara mandiri. Melalui aktivitas...</p>
+                    <a href="javascript:void(0)" class="open-detail" data-project-id="3" aria-label="Buka detail proyek"><i class='bx bx-link-external'></i></a>
+                </div>
+            </div>
+
         </div>
+    </section>
 
-        <!-- Project 3: Tanaman Herbal -->
-        <div class="portfolio-box">
-            <div class="portfolio-img-wrapper">
-                <img src="tanaman herbal.jpg" alt="Project 3">
-            </div>
-            <div class="portfolio-layer">
-                <h4>Penanaman Tanaman Herbal (PPLG)</h4>
-                <p class="portfolio-desc">Proyek penanaman tanaman herbal ini merupakan dokumentasi praktis mengenai proses penanaman dan pemeliharaan tanaman herbal secara mandiri. Melalui aktivitas...</p>
-                <a href="javascript:void(0)" class="open-detail" data-project-id="3"><i class='bx bx-link-external'></i></a>
-            </div>
+    <!-- Sertifikat (terpisah dari proyek) -->
+    <section class="certificates" id="certificates">
+        <h2 class="heading">Sertifikat <span>Saya</span></h2>
+        <div class="certificate-container">
+
+            <article class="certificate-card">
+                <button type="button" class="certificate-thumb" data-full="Python_Developer_certificate.jpg" aria-label="Perbesar sertifikat Python Developer">
+                    <img src="Python_Developer_certificate.jpg" alt="Sertifikat kursus Python Developer dari Sololearn atas nama Arzyki Marvel Utomo" loading="lazy">
+                    <span><i class='bx bx-zoom-in'></i> Perbesar</span>
+                </button>
+                <div class="certificate-info">
+                    <h3>Python Developer</h3>
+                    <p class="certificate-issuer">Sololearn</p>
+                    <ul class="certificate-meta">
+                        <li><strong>Terbit:</strong> 26 November 2026</li>
+                        <li><strong>ID Sertifikat:</strong> CC-SRBFMZRQ</li>
+                    </ul>
+                    <a href="Python_Developer_certificate.jpg" class="btn" download>Unduh</a>
+                </div>
+            </article>
+
+            <article class="certificate-card">
+                <button type="button" class="certificate-thumb" data-full="Web_Development_certificate.jpg" aria-label="Perbesar sertifikat Web Development">
+                    <img src="Web_Development_certificate.jpg" alt="Sertifikat kursus Web Development dari Sololearn atas nama Arzyki Marvel Utomo" loading="lazy">
+                    <span><i class='bx bx-zoom-in'></i> Perbesar</span>
+                </button>
+                <div class="certificate-info">
+                    <h3>Web Development</h3>
+                    <p class="certificate-issuer">Sololearn</p>
+                    <ul class="certificate-meta">
+                        <li><strong>Terbit:</strong> 26 November 2026</li>
+                        <li><strong>ID Sertifikat:</strong> CC-6JCDGE4W</li>
+                    </ul>
+                    <a href="Web_Development_certificate.jpg" class="btn" download>Unduh</a>
+                </div>
+            </article>
+
         </div>
+    </section>
 
-    </div>
-</section>
-    <!-- Section Contact -->
+    <!-- Kontak -->
     <section class="contact" id="contact">
-        <h2 class="heading">Contact <span>Me</span></h2>
+        <h2 class="heading">Hubungi <span>Saya</span></h2>
         <form action="#">
             <div class="input-field">
-                <input type="text" placeholder="Full Name" required>
-                <input type="email" placeholder="Email Address" required>
+                <input type="text" placeholder="Nama Lengkap" aria-label="Nama lengkap" required>
+                <input type="email" placeholder="Alamat Email" aria-label="Alamat email" required>
             </div>
-            <textarea name="" id="" cols="30" rows="10" placeholder="Your Message" required></textarea>
-            <button type="submit" class="btn">Send Message</button>
+            <textarea name="message" id="message" cols="30" rows="10" placeholder="Pesan Anda" aria-label="Pesan Anda" required></textarea>
+            <button type="submit" class="btn">Kirim Pesan</button>
         </form>
+        <div class="contact-social">
+            <a href="mailto:tacullarr@gmail.com" aria-label="Email"><i class='bx bxl-gmail'></i></a>
+            <a href="https://wa.me/6285648684896" target="_blank" rel="noopener" aria-label="WhatsApp"><i class='bx bxl-whatsapp'></i></a>
+            <a href="https://www.linkedin.com/in/arzyki-marvel-utomo" target="_blank" rel="noopener" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+            <a href="https://www.instagram.com/arzykimarvel" target="_blank" rel="noopener" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+            <a href="https://arzykimarvelutomo.wordpress.com" target="_blank" rel="noopener" aria-label="WordPress"><i class='bx bxl-wordpress'></i></a>
+        </div>
     </section>
 
-    <!-- Popup Wrapper (Login & Register Form) -->
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; <span id="year">2026</span> Arzyki Marvel Utomo. Hak cipta dilindungi.</p>
+        <a href="#home">Kembali ke atas</a>
+    </footer>
+
+    <!-- Popup Masuk & Daftar -->
     <div class="wrapper">
         <span class="icon-close">
             <ion-icon name="close"></ion-icon>
         </span>
 
-        <!-- Form Login -->
         <div class="form-box login">
-            <h2>Login</h2>
+            <h2>Masuk</h2>
             <form action="#">
                 <div class="input-box">
-                    <span class="icon">
-                        <ion-icon name="mail"></ion-icon>
-                    </span>
+                    <span class="icon"><ion-icon name="mail"></ion-icon></span>
                     <input type="email" required>
                     <label>Email</label>
                 </div>
                 <div class="input-box">
-                    <span class="icon">
-                        <ion-icon name="lock-closed"></ion-icon>
-                    </span>
+                    <span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
                     <input type="password" required>
-                    <label>Password</label>
+                    <label>Kata Sandi</label>
                 </div>
                 <div class="remember-forgot">
-                    <label><input type="checkbox"> Remember me</label>
-                    <a href="#">Forgot Password?</a>
+                    <label><input type="checkbox"> Ingat saya</label>
+                    <a href="#">Lupa kata sandi?</a>
                 </div>
-                <button type="submit" class="btn">Login</button>
+                <button type="submit" class="btn">Masuk</button>
                 <div class="login-register">
-                    <p>Don't have an account? <a href="#" class="register-link">Register</a></p>
+                    <p>Belum punya akun? <a href="#" class="register-link">Daftar</a></p>
                 </div>
             </form>
         </div>
 
-        <!-- Form Register -->
         <div class="form-box register">
-            <h2>Registration</h2>
+            <h2>Pendaftaran</h2>
             <form action="#">
                 <div class="input-box">
-                    <span class="icon">
-                        <ion-icon name="person"></ion-icon>
-                    </span>
+                    <span class="icon"><ion-icon name="person"></ion-icon></span>
                     <input type="text" required>
-                    <label>Username</label>
+                    <label>Nama Pengguna</label>
                 </div>
                 <div class="input-box">
-                    <span class="icon">
-                        <ion-icon name="mail"></ion-icon>
-                    </span>
+                    <span class="icon"><ion-icon name="mail"></ion-icon></span>
                     <input type="email" required>
                     <label>Email</label>
                 </div>
                 <div class="input-box">
-                    <span class="icon">
-                        <ion-icon name="lock-closed"></ion-icon>
-                    </span>
+                    <span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
                     <input type="password" required>
-                    <label>Password</label>
+                    <label>Kata Sandi</label>
                 </div>
                 <div class="remember-forgot">
-                    <label><input type="checkbox"> I agree to the terms & conditions</label>
+                    <label><input type="checkbox"> Saya setuju dengan syarat &amp; ketentuan</label>
                 </div>
-                <button type="submit" class="btn">Register</button>
+                <button type="submit" class="btn">Daftar</button>
                 <div class="login-register">
-                    <p>Already have an account? <a href="#" class="login-link">Login</a></p>
+                    <p>Sudah punya akun? <a href="#" class="login-link">Masuk</a></p>
                 </div>
             </form>
         </div>
     </div>
 
-    <!-- Script JavaScript & Ion Icons -->
+    <!-- Pop-Up Detail Proyek -->
+    <div id="portfolio-modal" class="portfolio-modal">
+        <div class="portfolio-modal-content">
+            <span class="close-portfolio-modal">&times;</span>
+            <h2 id="modal-project-title">Judul Proyek</h2>
+            <div id="modal-project-desc" class="modal-body-text"></div>
+        </div>
+    </div>
+
+    <!-- Lightbox Sertifikat -->
+    <div class="cert-lightbox" id="cert-lightbox" role="dialog" aria-label="Pratinjau sertifikat">
+        <button type="button" class="cert-lightbox-close" aria-label="Tutup pratinjau">&times;</button>
+        <img src="" alt="Sertifikat diperbesar">
+    </div>
+
+    <!-- Script -->
     <script src="script.js"></script>
     <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
     <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
-    <!-- Pop-Up Jendela Detail Proyek (Wajib ada di sebelum </body>) -->
-<div id="portfolio-modal" class="portfolio-modal">
-    <div class="portfolio-modal-content">
-        <span class="close-portfolio-modal">&times;</span>
-        <h2 id="modal-project-title">Judul Proyek</h2>
-        <div id="modal-project-desc" class="modal-body-text"></div>
-    </div>
-</div>
-
+    <script>
+        (function () {
+            var box = document.getElementById('cert-lightbox');
+            var img = box.querySelector('img');
+            function close() { box.classList.remove('open'); }
+            document.querySelectorAll('.certificate-thumb').forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    img.src = btn.dataset.full;
+                    box.classList.add('open');
+                });
+            });
+            box.addEventListener('click', close);
+            document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+            document.getElementById('year').textContent = new Date().getFullYear();
+        })();
+    </script>
 </body>
 </html>
