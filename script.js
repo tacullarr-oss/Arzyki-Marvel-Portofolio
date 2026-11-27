@@ -1,101 +1,48 @@
-const wrapper = document.querySelector('.wrapper');
-const loginLink = document.querySelector('.register-link');
-const registerLink = document.querySelector('.login-link');
-const btnPopup = document.querySelector('.btnLogin-popup');
-const iconClose = document.querySelector('.icon-close');
-const menuIcon = document.querySelector('#menu-icon');
-const navbar = document.querySelector('.navbar');
-const sections = document.querySelectorAll('section');
-const navLinks = document.querySelectorAll('header nav a');
+/* script.js — menu, popup login, detail proyek, penanda menu aktif */
+(function () {
+    var $ = function (s) { return document.querySelector(s); };
+    var $$ = function (s) { return document.querySelectorAll(s); };
 
-// Mobile Menu Toggle
-menuIcon.onclick = () => {
-    menuIcon.classList.toggle('bx-x');
-    navbar.classList.toggle('active');
-};
-
-// Scroll Active Link Logic
-window.onscroll = () => {
-    sections.forEach(sec => {
-        let top = window.scrollY;
-        let offset = sec.offsetTop - 150;
-        let height = sec.offsetHeight;
-        let id = sec.getAttribute('id');
-
-        if(top >= offset && top < offset + height) {
-            navLinks.forEach(links => {
-                links.classList.remove('active');
-                document.querySelector('header nav a[href*=' + id + ']').classList.add('active');
-            });
-        };
+    /* Menu HP */
+    var nav = $('.navbar');
+    $('#menu-icon').addEventListener('click', function () { nav.classList.toggle('active'); });
+    $$('.navbar a').forEach(function (a) {
+        a.addEventListener('click', function () { nav.classList.remove('active'); });
     });
 
-    menuIcon.classList.remove('bx-x');
-    navbar.classList.remove('active');
-};
+    /* Popup masuk / daftar */
+    var wrapper = $('.wrapper');
+    $('.btnLogin-popup').addEventListener('click', function () { wrapper.classList.add('active-popup'); });
+    $('.icon-close').addEventListener('click', function () { wrapper.classList.remove('active-popup', 'active'); });
+    $('.register-link').addEventListener('click', function (e) { e.preventDefault(); wrapper.classList.add('active'); });
+    $('.login-link').addEventListener('click', function (e) { e.preventDefault(); wrapper.classList.remove('active'); });
 
-registerLink.addEventListener('click', () => {
-    wrapper.classList.remove('active');
-});
-
-loginLink.addEventListener('click', () => {
-    wrapper.classList.add('active');
-});
-
-btnPopup.addEventListener('click', () => {
-    wrapper.classList.add('active-popup');
-});
-
-iconClose.addEventListener('click', () => {
-    wrapper.classList.remove('active-popup');
-    wrapper.classList.remove('active');
-});
-
-// --- JAVASCRIPT MODAL DETAIL PROYEK ---
-const projectModal = document.getElementById("portfolio-modal");
-const closeProjectModal = document.querySelector(".close-portfolio-modal");
-const modalProjectTitle = document.getElementById("modal-project-title");
-const modalProjectDesc = document.getElementById("modal-project-desc");
-
-// Project Data Object with Full Descriptions
-const projectData = {
-    1: {
-        title: "Menanam Kangkung: Solusi Ketahanan Pangan",
-        description: "Proyek penanaman kangkung dalam mata pelajaran Pengembangan Perangkat Lunak dan Gim (PPLG) ini menjadi langkah nyata dalam menghubungkan dunia vokasi dengan ketahanan pangan nasional. Melalui praktik langsung di lapangan, siswa SMK Krian 1 belajar menerapkan teknik pertanian modern untuk menghasilkan kangkung berkualitas tinggi. Proyek ini tidak hanya mengajarkan cara menanam dan merawat tanaman, tetapi juga membuka peluang bisnis bagi siswa untuk memahami value chain dalam agribisnis. Dengan dukungan teknologi informasi, dokumentasi proyek ini dilakukan secara sistematis untuk menciptakan best practices yang dapat diterapkan oleh komunitas lokal."
-    },
-    2: {
-        title: "Membuat Web Portfolio Interaktif",
-        description: "Pembuatan website portofolio interaktif menggunakan HTML, CSS, dan JavaScript modern di SMK Krian 1. Proyek ini dirancang untuk menampilkan kemampuan dan karya-karya terbaik sebagai bagian dari pembelajaran web development. Dengan menggunakan teknik responsive design, website ini dapat diakses dengan baik di berbagai perangkat dari desktop hingga mobile. Fitur-fitur interaktif seperti smooth scrolling, animated transitions, dan modal popup membuat pengalaman pengguna menjadi lebih engaging dan profesional. Proyek ini juga mengintegrasikan form contact dan login system untuk mendemonstrasikan kemampuan dalam handling form dan user authentication."
-    },
-    3: {
-        title: "Penanaman Tanaman Herbal (PPLG)",
-        description: "Proyek penanaman tanaman herbal ini merupakan dokumentasi praktis mengenai proses penanaman dan pemeliharaan tanaman herbal secara mandiri. Melalui aktivitas ini, siswa PPLG di SMK Krian 1 mempelajari berbagai jenis tanaman herbal yang memiliki nilai guna tinggi dalam bidang kesehatan dan industri farmasi. Proyek mencakup tahapan persiapan lahan, penanaman benih, irigasi, pemupukan, dan panen dengan standar keberlanjutan lingkungan. Selain aspek agronomis, proyek ini juga mengeksplorasi peluang komersial dengan mengidentifikasi pasar potensial untuk produk herbal berkualitas. Dokumentasi digital yang lengkap memudahkan berbagi pengetahuan dengan generasi siswa berikutnya dan komunitas yang tertarik mengembangkan pertanian herbal."
-    }
-};
-
-document.querySelectorAll(".open-detail").forEach((button) => {
-    button.addEventListener("click", function (e) {
-        e.preventDefault();
-        
-        const projectId = this.getAttribute("data-project-id");
-        const project = projectData[projectId];
-        
-        if (project) {
-            modalProjectTitle.innerText = project.title;
-            modalProjectDesc.innerText = project.description;
-            projectModal.style.display = "flex";
-        }
+    /* Popup detail proyek: isi diambil dari <div class="project-detail" id="project-N"> di index.html */
+    var modal = $('#portfolio-modal');
+    $$('.open-detail').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+            var box = btn.closest('.portfolio-box');
+            var detail = document.getElementById('project-' + btn.dataset.projectId);
+            $('#modal-project-title').textContent = box.querySelector('h4').textContent;
+            $('#modal-project-desc').innerHTML = detail ? detail.innerHTML : '';
+            modal.style.display = 'flex';
+        });
     });
-});
+    function closeModal() { modal.style.display = 'none'; }
+    $('.close-portfolio-modal').addEventListener('click', closeModal);
+    modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(); });
+    document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') { closeModal(); wrapper.classList.remove('active-popup', 'active'); }
+    });
 
-if(closeProjectModal) {
-    closeProjectModal.onclick = () => {
-        projectModal.style.display = "none";
-    };
-}
-
-window.addEventListener("click", (e) => {
-    if (e.target === projectModal) {
-        projectModal.style.display = "none";
+    /* Penanda menu aktif saat scroll */
+    var sections = $$('section[id]');
+    var links = $$('.navbar a[href^="#"]');
+    function mark() {
+        var y = window.scrollY + 140, current = 'home';
+        sections.forEach(function (s) { if (s.offsetTop <= y) current = s.id; });
+        links.forEach(function (a) { a.classList.toggle('active', a.getAttribute('href') === '#' + current); });
     }
-});
+    window.addEventListener('scroll', mark);
+    mark();
+})();
