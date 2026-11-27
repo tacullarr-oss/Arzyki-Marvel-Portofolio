@@ -45,4 +45,27 @@
     }
     window.addEventListener('scroll', mark);
     mark();
+
+    /* Form kontak: buka email atau WhatsApp dengan pesan terisi */
+    var form = $('#contact-form');
+    var EMAIL = 'marvelarzyki@gmail.com';
+    var WA = '6285648684896';
+    function readForm() {
+        var d = new FormData(form);
+        return { nama: d.get('nama').trim(), email: d.get('email').trim(), pesan: d.get('message').trim() };
+    }
+    form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var f = readForm();
+        var body = f.pesan + '\n\nNama: ' + f.nama + '\nEmail: ' + f.email;
+        window.location.href = 'mailto:' + EMAIL +
+            '?subject=' + encodeURIComponent('Pesan dari portofolio: ' + f.nama) +
+            '&body=' + encodeURIComponent(body);
+    });
+    $('#send-wa').addEventListener('click', function () {
+        if (!form.reportValidity()) return;
+        var f = readForm();
+        var text = 'Halo Arzyki, saya ' + f.nama + ' (' + f.email + ').\n\n' + f.pesan;
+        window.open('https://wa.me/' + WA + '?text=' + encodeURIComponent(text), '_blank', 'noopener');
+    });
 })();

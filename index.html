@@ -49,12 +49,12 @@
             <p>Saya siswa jurusan <strong>Rekayasa Perangkat Lunak (RPL)</strong> di SMK Krian 1 yang tertarik pada pengembangan web dan pemrograman. Saya senang mempelajari teknologi baru dan membuat proyek digital yang bermanfaat.</p>
 
             <div class="btn-box">
-                <a href="mailto:tacullarr@gmail.com">Hubungi Saya</a>
+                <a href="mailto:marvelarzyki@gmail.com">Hubungi Saya</a>
                 <a href="#portfolio">Lihat Proyek</a>
             </div>
 
             <div class="home-sci">
-                <a href="mailto:tacullarr@gmail.com" aria-label="Email"><i class='bx bxl-gmail'></i></a>
+                <a href="mailto:marvelarzyki@gmail.com" aria-label="Email"><i class='bx bxl-gmail'></i></a>
                 <a href="https://wa.me/6285648684896" target="_blank" rel="noopener" aria-label="WhatsApp"><i class='bx bxl-whatsapp'></i></a>
                 <a href="https://www.linkedin.com/in/arzyki-marvel-utomo" target="_blank" rel="noopener" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
                 <a href="https://www.instagram.com/arzykimarvel" target="_blank" rel="noopener" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
@@ -331,18 +331,22 @@
         <h2 class="heading">Hubungi <span>Saya</span></h2>
         <p class="contact-intro">Punya pertanyaan, ajakan kolaborasi, atau ingin berdiskusi tentang proyek? Kirim pesan lewat form ini atau hubungi saya langsung lewat kontak di samping.</p>
         <div class="contact-grid">
-        <form action="#">
+        <form id="contact-form" action="#">
             <div class="input-field">
-                <input type="text" placeholder="Nama Lengkap" aria-label="Nama lengkap" required>
-                <input type="email" placeholder="Alamat Email" aria-label="Alamat email" required>
+                <input type="text" name="nama" placeholder="Nama Lengkap" aria-label="Nama lengkap" required>
+                <input type="email" name="email" placeholder="Alamat Email" aria-label="Alamat email" required>
             </div>
             <textarea name="message" id="message" cols="30" rows="10" placeholder="Pesan Anda" aria-label="Pesan Anda" required></textarea>
-            <button type="submit" class="btn">Kirim Pesan</button>
+            <div class="form-actions">
+                <button type="submit" class="btn" id="send-email"><i class='bx bxl-gmail'></i> Kirim lewat Email</button>
+                <button type="button" class="btn btn-outline" id="send-wa"><i class='bx bxl-whatsapp'></i> Kirim lewat WhatsApp</button>
+            </div>
+            <p class="form-note">Tombol ini membuka aplikasi email atau WhatsApp Anda dengan pesan yang sudah terisi. Pesan baru terkirim setelah Anda menekan kirim di sana.</p>
         </form>
         <div class="contact-list">
-            <a class="contact-info" href="mailto:tacullarr@gmail.com">
+            <a class="contact-info" href="mailto:marvelarzyki@gmail.com">
                 <i class='bx bxl-gmail' aria-hidden="true"></i>
-                <div><h3>Email</h3><span>tacullarr@gmail.com</span></div>
+                <div><h3>Email</h3><span>marvelarzyki@gmail.com</span></div>
             </a>
             <a class="contact-info" href="https://wa.me/6285648684896" target="_blank" rel="noopener">
                 <i class='bx bxl-whatsapp' aria-hidden="true"></i>
