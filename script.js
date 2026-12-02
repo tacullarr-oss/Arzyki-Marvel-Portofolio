@@ -3,7 +3,6 @@
     var $ = function (s) { return document.querySelector(s); };
     var $$ = function (s) { return document.querySelectorAll(s); };
 
-    /* Kamus Bahasa Indonesia & Inggris */
     var translations = {
         id: {
             'nav.home': 'Beranda',
@@ -295,4 +294,5 @@
         });
 
         $$('[data-i18n-placeholder]').forEach(function (el) {
-            var key = el
+            var key = el.getAttribute('data-i18n-placeholder');
+   
