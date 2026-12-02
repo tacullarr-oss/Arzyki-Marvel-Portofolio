@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portofolio Arzyki Marvel Utomo, siswa SMK Krian 1 jurusan Rekayasa Perangkat Lunak (RPL) yang tertarik pada pengembangan web." data-i18n-attr="content:meta.desc">
+    <title data-i18n="meta.title">Arzyki Marvel Portofolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <script>
+        (function () {
+            var t = null;
+            try { t = localStorage.getItem('theme'); } catch (e) {}
+            if (t !== 'dark' && t !== 'light') t = window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+            document.documentElement.setAttribute('data-theme', t);
+        })();
+    </script>
+</head>
+<body>
+
+    <!-- Header / Navigasi Utama -->
+    <header class="header">
+        <a href="#home" class="logo">Arzyki.</a>
+        <i class='bx bx-menu' id="menu-icon" aria-label="Buka menu" data-i18n-attr="aria-label:nav.menu"></i>
+
+        <nav class="navbar">
+            <a href="#home" class="active" data-i18n="nav.home">Beranda</a>
+            <a href="#about" data-i18n="nav.about">Tentang</a>
+            <a href="#education" data-i18n="nav.edu">Pendidikan</a>
+            <a href="#services" data-i18n="nav.services">Layanan</a>
+            <a href="#skills" data-i18n="nav.skills">Keahlian</a>
+            <a href="#portfolio" data-i18n="nav.projects">Proyek</a>
+            <a href="#certificates" data-i18n="nav.certs">Sertifikat</a>
+            <a href="#contact" data-i18n="nav.contact">Kontak</a>
+            <button class="btnLogin-popup" data-i18n="login">Masuk</button>
+        </nav>
+        <div class="lang-toggle" role="group" aria-label="Pilih bahasa" data-i18n-attr="aria-label:lang.group">
+            <button type="button" data-lang="id" lang="id" aria-pressed="true" title="Bahasa Indonesia">ID</button>
+            <button type="button" data-lang="en" lang="en" aria-pressed="false" title="English">EN</button>
+        </div>
+        <button type="button" class="theme-toggle" id="theme-toggle" aria-label="Ganti mode terang atau gelap" title="Ganti mode terang/gelap" data-i18n-attr="title:theme.title;aria-label:theme.label"><svg class="i-moon" viewBox="0 0 24 24"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg><svg class="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg></button>
+    </header>
+
+    <!-- Halaman Utama -->
+    <section class="home" id="home">
+        <div class="home-content">
+            <h1 data-i18n="home.h1">Halo, saya Arzyki Marvel</h1>
+            <h3 data-i18n="home.h3">Siswa RPL di SMK Krian 1</h3>
+            <p data-i18n-html="home.p">Saya siswa jurusan <strong>Rekayasa Perangkat Lunak (RPL)</strong> di SMK Krian 1 yang tertarik pada pengembangan web dan pemrograman. Saya senang mempelajari teknologi baru dan membuat proyek digital yang bermanfaat.</p>
+
+            <div class="btn-box">
+                <a href="mailto:marvelarzyki@gmail.com" data-i18n="home.contact">Hubungi Saya</a>
+                <a href="#portfolio" data-i18n="home.projects">Lihat Proyek</a>
+            </div>
+
+            <div class="home-sci">
+                <a href="mailto:marvelarzyki@gmail.com" aria-label="Email"><i class='bx bxl-gmail'></i></a>
+                <a href="https://wa.me/6285648684896" target="_blank" rel="noopener" aria-label="WhatsApp"><i class='bx bxl-whatsapp'></i></a>
+                <a href="https://www.linkedin.com/in/arzyki-marvel-utomo" target="_blank" rel="noopener" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                <a href="https://www.instagram.com/arzykimarvel" target="_blank" rel="noopener" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+                <a href="https://arzykimarvelutomo.wordpress.com" target="_blank" rel="noopener" aria-label="WordPress"><i class='bx bxl-wordpress'></i></a>
+            </div>
+        </div>
+
+        <div class="home-img">
+            <img src="foto.png" alt="Arzyki Marvel mengenakan seragam sekolah" data-i18n-attr="alt:home.alt">
+        </div>
+    </section>
+
+    <!-- Tentang -->
+    <section class="about" id="about">
+        <h2 class="heading" data-i18n-html="about.h2">Tentang <span>Saya</span></h2>
+        <div class="about-content">
+            <p data-i18n="about.p1">Saya siswa jurusan Rekayasa Perangkat Lunak (RPL) di SMK Krian 1 yang tertarik pada pengembangan web dan pemrograman. Saya senang mempelajari teknologi baru dan membuat proyek digital yang bermanfaat. Saya sudah menyelesaikan kursus Web Development dan Python Developer di Sololearn, dan sekarang baru mulai ikut belajar di Dicoding.</p>
+            <p data-i18n="about.p2">Di luar pelajaran sekolah, saya belajar mandiri lewat kursus daring dan membuat proyek kecil, seperti website portofolio ini, untuk melatih apa yang sudah saya pelajari.</p>
+            <dl class="about-facts">
+                <div><dt data-i18n="fact.name">Nama</dt><dd>Arzyki Marvel Utomo</dd></div>
+                <div><dt data-i18n="fact.school">Sekolah</dt><dd>SMK Krian 1</dd></div>
+                <div><dt data-i18n="fact.major">Jurusan</dt><dd data-i18n="major.value">Rekayasa Perangkat Lunak (RPL)</dd></div>
+                <div><dt data-i18n="fact.loc">Domisili</dt><dd data-i18n="fact.locv">Kab. Sidoarjo</dd></div>
+                <div><dt data-i18n="fact.interest">Minat</dt><dd data-i18n="fact.interestv">Pengembangan web dan pemrograman</dd></div>
+                <div><dt data-i18n="fact.done">Kursus selesai</dt><dd data-i18n="fact.donev">Web Development dan Python Developer serta python di tingkat intermediate (Sololearn)</dd></div>
+                <div><dt data-i18n="fact.learning">Sedang belajar</dt><dd data-i18n="fact.learningv">Dicoding (baru mulai)</dd></div>
+            </dl>
+            <div class="about-actions">
+                <a href="cv-arzyki.pdf" class="btn" download="CV-Arzyki-Marvel-Utomo.pdf"><i class='bx bx-download'></i> <span data-i18n="about.cv">Unduh CV</span></a>
+                <a href="#certificates" class="btn btn-outline" data-i18n="about.certs">Lihat Sertifikat</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pendidikan -->
+    <section class="education" id="education">
+        <h2 class="heading" data-i18n-html="edu.h2">Latar <span>Pendidikan</span></h2>
+        <div class="education-container">
+            <article class="education-card">
+                <div class="education-icon"><i class='bx bxs-graduation'></i></div>
+                <div class="education-info">
+                    <h3>SMK Krian 1</h3>
+                    <p class="education-major" data-i18n="major.value">Rekayasa Perangkat Lunak (RPL)</p>
+                    <p data-i18n="edu.p">Mempelajari dasar pemrograman, pengembangan web, dan pembuatan perangkat lunak melalui praktik dan proyek langsung di sekolah.</p>
+                    <h4 class="info-label" data-i18n="edu.focus">Fokus belajar</h4>
+                    <ul class="chip-list">
+                        <li data-i18n="chip.basics">Dasar pemrograman</li>
+                        <li data-i18n="chip.web">Pengembangan web</li>
+                        <li data-i18n="chip.software">Pembuatan perangkat lunak</li>
+                        <li>Python</li>
+                        <li data-i18n="chip.ui">Desain antarmuka (UI/UX)</li>
+                    </ul>
+                    <h4 class="info-label" data-i18n="edu.outside">Belajar di luar sekolah</h4>
+                    <p data-i18n="edu.outsidep">Kursus daring Web Development dan Python Developer dari Sololearn, keduanya sudah selesai dan bersertifikat. Saya juga baru mulai belajar di Dicoding dan masih di tahap awal.</p>
+                    <span class="education-status" data-i18n="edu.status">Sedang menempuh pendidikan</span>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Layanan -->
+    <section class="services" id="services">
+        <h2 class="heading" data-i18n-html="svc.h2">Layanan <span>Saya</span></h2>
+        <div class="services-container">
+            <div class="services-box">
+                <i class='bx bx-code-alt'></i>
+                <h3 data-i18n="svc.web">Pengembangan Web</h3>
+                <p data-i18n="svc.webp">Membangun website yang responsif dan modern.</p>
+                <ul class="check-list">
+                    <li data-i18n="svc.web1">Halaman yang rapi di HP, tablet, dan komputer</li>
+                    <li data-i18n="svc.web2">Dibuat dengan HTML, CSS, dan JavaScript</li>
+                    <li data-i18n="svc.web3">Mendukung mode terang dan gelap</li>
+                </ul>
+            </div>
+            <div class="services-box">
+                <i class='bx bxs-paint'></i>
+                <h3 data-i18n="svc.ui">Desain UI/UX</h3>
+                <p data-i18n="svc.uip">Desain antarmuka yang ramah pengguna dan enak dilihat.</p>
+                <ul class="check-list">
+                    <li data-i18n="svc.ui1">Tata letak yang bersih dan mudah dipahami</li>
+                    <li data-i18n="svc.ui2">Pilihan warna dan huruf yang konsisten</li>
+                    <li data-i18n="svc.ui3">Tombol dan menu yang jelas fungsinya</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Keahlian -->
+    <section class="skills" id="skills">
+        <h2 class="heading" data-i18n-html="skills.h2">Keahlian <span>Saya</span></h2>
+        <div class="skills-container">
+
+            <article class="skill-card level-2">
+                <i class='bx bxl-html5'></i>
+                <h3>HTML &amp; CSS</h3>
+                <p data-i18n="sk.html.p">Menyusun halaman web yang rapi, responsif, dan sesuai desain.</p>
+                <ul class="chip-list"><li data-i18n="sk.html.c1">Struktur halaman</li><li data-i18n="sk.html.c2">Tata letak responsif</li><li>Styling</li></ul>
+            <div class="skill-level" role="img" aria-label="Tingkat HTML dan CSS: Menengah" data-i18n-attr="aria-label:sk.html.lvl">
+                    <div class="skill-level-label"><span data-i18n="lvl.label">Tingkat</span><strong data-i18n="lvl.inter">Menengah</strong></div>
+                    <div class="skill-meter"><span></span><span></span><span></span></div>
+                    <div class="skill-scale"><span data-i18n="lvl.beginner">Pemula</span><span data-i18n="lvl.inter">Menengah</span><span data-i18n="lvl.adv">Mahir</span></div>
+                </div>
+            </article>
+
+            <article class="skill-card level-1">
+                <i class='bx bxl-javascript'></i>
+                <h3>JavaScript</h3>
+                <p data-i18n="sk.js.p">Membuat interaksi dasar pada halaman web, seperti popup dan menu.</p>
+                <ul class="chip-list"><li data-i18n="sk.js.c1">Popup dan modal</li><li data-i18n="sk.js.c2">Menu navigasi</li><li data-i18n="sk.js.c3">Interaksi dasar</li></ul>
+            <div class="skill-level" role="img" aria-label="Tingkat JavaScript: Pemula" data-i18n-attr="aria-label:sk.js.lvl">
+                    <div class="skill-level-label"><span data-i18n="lvl.label">Tingkat</span><strong data-i18n="lvl.beginner">Pemula</strong></div>
+                    <div class="skill-meter"><span></span><span></span><span></span></div>
+                    <div class="skill-scale"><span data-i18n="lvl.beginner">Pemula</span><span data-i18n="lvl.inter">Menengah</span><span data-i18n="lvl.adv">Mahir</span></div>
+                </div>
+            </article>
+
+            <article class="skill-card level-2">
+                <i class='bx bxl-python'></i>
+                <h3>Python</h3>
+                <p data-i18n="sk.py.p">Memahami dasar pemrograman Python dan logika program.</p>
+                <ul class="chip-list"><li data-i18n="sk.py.c1">Logika program</li><li data-i18n="sk.py.c2">Variabel dan fungsi</li><li data-i18n="sk.py.c3">Kursus Sololearn</li></ul>
+            <div class="skill-level" role="img" aria-label="Tingkat Python: Menengah" data-i18n-attr="aria-label:sk.py.lvl">
+                    <div class="skill-level-label"><span data-i18n="lvl.label">Tingkat</span><strong data-i18n="lvl.inter">Menengah</strong></div>
+                    <div class="skill-meter"><span></span><span></span><span></span></div>
+                    <div class="skill-scale"><span data-i18n="lvl.beginner">Pemula</span><span data-i18n="lvl.inter">Menengah</span><span data-i18n="lvl.adv">Mahir</span></div>
+                </div>
+            </article>
+
+            <article class="skill-card level-1">
+                <i class='bx bxs-paint'></i>
+                <h3>UI/UX Interface</h3>
+                <p data-i18n="sk.ui.p">Merancang tampilan antarmuka yang mudah dipakai dan nyaman dilihat.</p>
+                <ul class="chip-list"><li data-i18n="sk.ui.c1">Tata letak</li><li data-i18n="sk.ui.c2">Warna dan huruf</li><li data-i18n="sk.ui.c3">Kemudahan pakai</li></ul>
+            <div class="skill-level" role="img" aria-label="Tingkat UI/UX: Pemula" data-i18n-attr="aria-label:sk.ui.lvl">
+                    <div class="skill-level-label"><span data-i18n="lvl.label">Tingkat</span><strong data-i18n="lvl.beginner">Pemula</strong></div>
+                    <div class="skill-meter"><span></span><span></span><span></span></div>
+                    <div class="skill-scale"><span data-i18n="lvl.beginner">Pemula</span><span data-i18n="lvl.inter">Menengah</span><span data-i18n="lvl.adv">Mahir</span></div>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- Proyek -->
+    <section class="portfolio" id="portfolio">
+        <h2 class="heading" data-i18n-html="proj.h2">Proyek <span>Terbaru</span></h2>
+        <div class="portfolio-container">
+
+            <div class="portfolio-box">
+                <div class="portfolio-img-wrapper">
+                    <img src="kangkung.jpg" alt="Proyek menanam kangkung" loading="lazy" data-i18n-attr="alt:p1.alt">
+                </div>
+                <div class="portfolio-layer">
+                    <ul class="chip-list"><li data-i18n="chip.food">Ketahanan pangan</li><li data-i18n="chip.doc">Dokumentasi</li></ul>
+                    <h4 data-i18n="p1.title">Menanam Kangkung: Solusi Ketahanan Pangan</h4>
+                    <p class="portfolio-desc" data-i18n="p1.desc">Proyek penanaman kangkung dalam mata pelajaran Pengembangan Perangkat Lunak dan Gim (PPLG) sebagai langkah nyata menghubungkan dunia vokasi dengan ketahanan pangan.</p>
+                    <a href="javascript:void(0)" class="open-detail" data-project-id="1" aria-label="Buka detail proyek Menanam Kangkung: Solusi Ketahanan Pangan" data-i18n-attr="aria-label:p1.aria"><span data-i18n="proj.detail">Lihat detail</span> <i class='bx bx-right-arrow-alt'></i></a>
+                </div>
+                <div class="project-detail" id="project-1" hidden>
+                    <p data-i18n="p1.d.p">Proyek penanaman kangkung dalam mata pelajaran Pengembangan Perangkat Lunak dan Gim (PPLG) ini menjadi langkah nyata dalam menghubungkan dunia vokasi dengan ketahanan pangan.</p>
+                    <h5 data-i18n="d.goals">Tujuan</h5>
+                    <ul>
+                        <li data-i18n="p1.g1">Mengenal praktik ketahanan pangan sederhana yang bisa dilakukan siapa saja.</li>
+                        <li data-i18n="p1.g2">Melatih tanggung jawab merawat tanaman secara rutin.</li>
+                        <li data-i18n="p1.g3">Mendokumentasikan proses dari awal tanam sampai tumbuh.</li>
+                    </ul>
+                    <h5 data-i18n="d.did">Yang saya lakukan</h5>
+                    <ul>
+                        <li data-i18n="p1.w1">Menanam kangkung di dalam pot.</li>
+                        <li data-i18n="p1.w2">Merawat tanaman dengan menyiram dan menjaganya tetap mendapat cahaya.</li>
+                        <li data-i18n="p1.w3">Memotret dan mencatat perkembangan tanaman.</li>
+                    </ul>
+                    <h5 data-i18n="d.learned">Yang saya pelajari</h5>
+                    <p data-i18n="p1.l">Kangkung tumbuh cepat dan cocok ditanam di lahan sempit. Hasil yang baik datang dari perawatan rutin dan kesabaran.</p>
+                </div>
+            </div>
+
+            <div class="portfolio-box">
+                <div class="portfolio-img-wrapper">
+                    <img src="web.png" alt="Proyek web portofolio interaktif" loading="lazy" data-i18n-attr="alt:p2.alt">
+                </div>
+                <div class="portfolio-layer">
+                    <ul class="chip-list"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+                    <h4 data-i18n="p2.title">Membuat Web Portfolio Interaktif</h4>
+                    <p class="portfolio-desc" data-i18n="p2.desc">Website portofolio interaktif dengan HTML, CSS, dan JavaScript yang dibuat di SMK Krian 1 untuk menampilkan kemampuan dan karya saya.</p>
+                    <a href="javascript:void(0)" class="open-detail" data-project-id="2" aria-label="Buka detail proyek Membuat Web Portfolio Interaktif" data-i18n-attr="aria-label:p2.aria"><span data-i18n="proj.detail">Lihat detail</span> <i class='bx bx-right-arrow-alt'></i></a>
+                </div>
+                <div class="project-detail" id="project-2" hidden>
+                    <p data-i18n="p2.d.p">Pembuatan website portofolio interaktif menggunakan HTML, CSS, dan JavaScript modern di SMK Krian 1. Proyek ini dirancang untuk menampilkan kemampuan dan karya saya.</p>
+                    <h5 data-i18n="d.features">Fitur</h5>
+                    <ul>
+                        <li data-i18n="p2.f1">Navigasi satu halaman dengan menu yang menyesuaikan layar HP.</li>
+                        <li data-i18n="p2.f2">Mode terang dan gelap.</li>
+                        <li data-i18n="p2.f3">Popup masuk dan daftar, popup detail proyek, serta pratinjau sertifikat.</li>
+                        <li data-i18n="p2.f4">Tampilan rapi di HP, tablet, dan komputer.</li>
+                    </ul>
+                    <h5 data-i18n="d.tech">Teknologi</h5>
+                    <p data-i18n="p2.t">HTML untuk struktur, CSS untuk tampilan dan tata letak responsif, serta JavaScript untuk interaksi.</p>
+                    <h5 data-i18n="d.learned">Yang saya pelajari</h5>
+                    <p data-i18n="p2.l">Menyusun tata letak yang responsif dan membuat interaksi dasar pada halaman web.</p>
+                </div>
+            </div>
+
+            <div class="portfolio-box">
+                <div class="portfolio-img-wrapper">
+                    <img src="tanaman_herbal.jpg" alt="Tanaman herbal dalam pot tanah liat" loading="lazy" data-i18n-attr="alt:p3.alt">
+                </div>
+                <div class="portfolio-layer">
+                    <ul class="chip-list"><li data-i18n="chip.herbal">Tanaman herbal</li><li data-i18n="chip.doc">Dokumentasi</li></ul>
+                    <h4 data-i18n="p3.title">Penanaman Tanaman Herbal (PPLG)</h4>
+                    <p class="portfolio-desc" data-i18n="p3.desc">Dokumentasi praktis proses penanaman dan pemeliharaan tanaman herbal secara mandiri, dari menanam sampai merawat.</p>
+                    <a href="javascript:void(0)" class="open-detail" data-project-id="3" aria-label="Buka detail proyek Penanaman Tanaman Herbal (PPLG)" data-i18n-attr="aria-label:p3.aria"><span data-i18n="proj.detail">Lihat detail</span> <i class='bx bx-right-arrow-alt'></i></a>
+                </div>
+                <div class="project-detail" id="project-3" hidden>
+                    <p data-i18n="p3.d.p">Proyek penanaman tanaman herbal ini merupakan dokumentasi praktis mengenai proses penanaman dan pemeliharaan tanaman herbal secara mandiri.</p>
+                    <h5 data-i18n="d.did">Yang saya lakukan</h5>
+                    <ul>
+                        <li data-i18n="p3.w1">Menanam tanaman herbal di dalam pot tanah liat.</li>
+                        <li data-i18n="p3.w2">Merawat dan memantau pertumbuhannya secara rutin.</li>
+                        <li data-i18n="p3.w3">Mendokumentasikan hasilnya lewat foto.</li>
+                    </ul>
+                    <h5 data-i18n="d.benefits">Manfaat</h5>
+                    <p data-i18n="p3.b">Tanaman herbal yang ditanam sendiri mudah dijangkau di rumah dan melatih kebiasaan merawat tanaman dengan teliti.</p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Sertifikat (terpisah dari proyek) -->
+    <section class="certificates" id="certificates">
+        <h2 class="heading" data-i18n-html="cert.h2">Sertifikat <span>Saya</span></h2>
+        <div class="certificate-container">
+
+            <article class="certificate-card">
+                <button type="button" class="certificate-thumb" data-full="Python_Developer_certificate.jpg" aria-label="Perbesar sertifikat Python Developer" data-i18n-attr="aria-label:c1.aria">
+                    <img src="Python_Developer_certificate.jpg" alt="Sertifikat kursus Python Developer dari Sololearn atas nama Arzyki Marvel Utomo" loading="lazy" data-i18n-attr="alt:c1.alt">
+                    <span><i class='bx bx-zoom-in'></i> <span data-i18n="cert.enlarge">Perbesar</span></span>
+                </button>
+                <div class="certificate-info">
+                    <h3>Python Developer</h3>
+                    <p class="certificate-issuer">Sololearn</p>
+                    <p class="certificate-desc" data-i18n="c1.desc">Kursus daring tentang dasar hingga logika pemrograman Python.</p>
+                    <ul class="certificate-meta">
+                        <li data-i18n-html="cert.date1"><strong>Terbit:</strong> 26 November 2026</li>
+                        <li data-i18n-html="cert.id.CC-SRBFMZRQ"><strong>ID Sertifikat:</strong> CC-SRBFMZRQ</li>
+                    </ul>
+                    <a href="Python_Developer_certificate.jpg" class="btn" download data-i18n="cert.download">Unduh</a>
+                </div>
+            </article>
+
+            <article class="certificate-card">
+                <button type="button" class="certificate-thumb" data-full="Web_Development_certificate.jpg" aria-label="Perbesar sertifikat Web Development" data-i18n-attr="aria-label:c2.aria">
+                    <img src="Web_Development_certificate.jpg" alt="Sertifikat kursus Web Development dari Sololearn atas nama Arzyki Marvel Utomo" loading="lazy" data-i18n-attr="alt:c2.alt">
+                    <span><i class='bx bx-zoom-in'></i> <span data-i18n="cert.enlarge">Perbesar</span></span>
+                </button>
+                <div class="certificate-info">
+                    <h3>Web Development</h3>
+                    <p class="certificate-issuer">Sololearn</p>
+                    <p class="certificate-desc" data-i18n="c2.desc">Kursus daring tentang membuat halaman web dengan HTML, CSS, dan JavaScript.</p>
+                    <ul class="certificate-meta">
+                        <li data-i18n-html="cert.date1"><strong>Terbit:</strong> 26 November 2026</li>
+                        <li data-i18n-html="cert.id.CC-6JCDGE4W"><strong>ID Sertifikat:</strong> CC-6JCDGE4W</li>
+                    </ul>
+                    <a href="Web_Development_certificate.jpg" class="btn" download data-i18n="cert.download">Unduh</a>
+                </div>
+            </article>
+
+
+            <article class="certificate-card">
+                <button type="button" class="certificate-thumb" data-full="Python intermediate_certificate.jpg" aria-label="Perbesar sertifikat Python intermediate" data-i18n-attr="aria-label:c3.aria">
+                    <img src="Python intermediate_certificate.jpg" alt="Sertifikat kursus Python intermediate dari Sololearn atas nama Arzyki Marvel Utomo" loading="lazy" data-i18n-attr="alt:c3.alt">
+                    <span><i class='bx bx-zoom-in'></i> <span data-i18n="cert.enlarge">Perbesar</span></span>
+                </button>
+                <div class="certificate-info">
+                    <h3>Python intermediate</h3>
+                    <p class="certificate-issuer">Sololearn</p>
+                    <p class="certificate-desc" data-i18n="c3.desc">Kursus daring tentang dasar hingga logika pemrograman Python di tingkat menengah.</p>
+                    <ul class="certificate-meta">
+                        <li data-i18n-html="cert.date2"><strong>Terbit:</strong> 2 Desember 2026</li>
+                        <li data-i18n-html="cert.id.CC-C4V8VVE2"><strong>ID Sertifikat:</strong> CC-C4V8VVE2</li>
+                    </ul>
+                    <a href="Python intermediate_certificate.jpg" class="btn" download data-i18n="cert.download">Unduh</a>
+                </div>
+            </article>
+
+        </div>
+    </section>
+
+    <!-- Kontak -->
+    <section class="contact" id="contact">
+        <h2 class="heading" data-i18n-html="contact.h2">Hubungi <span>Saya</span></h2>
+        <p class="contact-intro" data-i18n="contact.intro">Punya pertanyaan, ajakan kolaborasi, atau ingin berdiskusi tentang proyek? Kirim pesan lewat form ini atau hubungi saya langsung lewat kontak di samping.</p>
+        <div class="contact-grid">
+        <form id="contact-form" action="#">
+            <div class="input-field">
+                <input type="text" name="nama" placeholder="Nama Lengkap" aria-label="Nama lengkap" required data-i18n-attr="aria-label:f.name.al;placeholder:f.name.ph">
+                <input type="email" name="email" placeholder="Alamat Email" aria-label="Alamat email" required data-i18n-attr="aria-label:f.email.al;placeholder:f.email.ph">
+            </div>
+            <textarea name="message" id="message" cols="30" rows="10" placeholder="Pesan Anda" aria-label="Pesan Anda" required data-i18n-attr="aria-label:f.msg.al;placeholder:f.msg.ph"></textarea>
+            <div class="form-actions">
+                <button type="submit" class="btn" data-i18n="f.send">Kirim Pesan</button>
+                <button type="button" class="btn btn-outline" id="send-wa"><i class='bx bxl-whatsapp' aria-hidden="true"></i> <span data-i18n="f.wa">Kirim lewat WhatsApp</span></button>
+            </div>
+        </form>
+        <div class="contact-list">
+            <a class="contact-info" href="mailto:marvelarzyki@gmail.com">
+                <i class='bx bxl-gmail' aria-hidden="true"></i>
+                <div><h3>Email</h3><span>marvelarzyki@gmail.com</span></div>
+            </a>
+            <a class="contact-info" href="https://wa.me/6285648684896" target="_blank" rel="noopener">
+                <i class='bx bxl-whatsapp' aria-hidden="true"></i>
+                <div><h3>WhatsApp</h3><span>+62 856-4868-4896</span></div>
+            </a>
+            <div class="contact-info">
+                <i class='bx bx-map' aria-hidden="true"></i>
+                <div>
+                    <h3 data-i18n="contact.addr">Alamat</h3>
+                    <address>Kab. Sidoarjo, Kec. Balongbendo, Ds. Waruberon, RT 08 RW 02</address>
+                </div>
+            </div>
+        </div>
+        </div>
+        <div class="contact-social">
+            <a href="mailto:marvelarzyki@gmail.com" aria-label="Email"><i class='bx bxl-gmail'></i></a>
+            <a href="https://wa.me/6285648684896" target="_blank" rel="noopener" aria-label="WhatsApp"><i class='bx bxl-whatsapp'></i></a>
+            <a href="https://www.linkedin.com/in/arzyki-marvel-utomo" target="_blank" rel="noopener" aria-label="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+            <a href="https://www.instagram.com/arzykimarvel" target="_blank" rel="noopener" aria-label="Instagram"><i class='bx bxl-instagram'></i></a>
+            <a href="https://arzykimarvelutomo.wordpress.com" target="_blank" rel="noopener" aria-label="WordPress"><i class='bx bxl-wordpress'></i></a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; <span id="year">2026</span> Arzyki Marvel Utomo. <span data-i18n="footer.rights">Hak cipta dilindungi.</span></p>
+        <a href="#home" data-i18n="footer.top">Kembali ke atas</a>
+    </footer>
+
+    <!-- Popup Masuk & Daftar -->
+    <div class="wrapper">
+        <span class="icon-close">
+            <ion-icon name="close"></ion-icon>
+        </span>
+
+        <div class="form-box login">
+            <h2 data-i18n="login">Masuk</h2>
+            <form action="#">
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="mail"></ion-icon></span>
+                    <input type="email" required>
+                    <label>Email</label>
+                </div>
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
+                    <input type="password" required>
+                    <label data-i18n="pw">Kata Sandi</label>
+                </div>
+                <div class="remember-forgot">
+                    <label><input type="checkbox"> <span data-i18n="login.remember">Ingat saya</span></label>
+                    <a href="#" data-i18n="login.forgot">Lupa kata sandi?</a>
+                </div>
+                <button type="submit" class="btn" data-i18n="login">Masuk</button>
+                <div class="login-register">
+                    <p><span data-i18n="login.noacc">Belum punya akun?</span> <a href="#" class="register-link" data-i18n="signup">Daftar</a></p>
+                </div>
+            </form>
+        </div>
+
+        <div class="form-box register">
+            <h2 data-i18n="reg.h2">Pendaftaran</h2>
+            <form action="#">
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="person"></ion-icon></span>
+                    <input type="text" required>
+                    <label data-i18n="reg.user">Nama Pengguna</label>
+                </div>
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="mail"></ion-icon></span>
+                    <input type="email" required>
+                    <label>Email</label>
+                </div>
+                <div class="input-box">
+                    <span class="icon"><ion-icon name="lock-closed"></ion-icon></span>
+                    <input type="password" required>
+                    <label data-i18n="pw">Kata Sandi</label>
+                </div>
+                <div class="remember-forgot">
+                    <label><input type="checkbox"> <span data-i18n="reg.agree">Saya setuju dengan syarat &amp; ketentuan</span></label>
+                </div>
+                <button type="submit" class="btn" data-i18n="signup">Daftar</button>
+                <div class="login-register">
+                    <p><span data-i18n="reg.hasacc">Sudah punya akun?</span> <a href="#" class="login-link" data-i18n="login">Masuk</a></p>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <!-- Pop-Up Detail Proyek -->
+    <div id="portfolio-modal" class="portfolio-modal">
+        <div class="portfolio-modal-content">
+            <span class="close-portfolio-modal">&times;</span>
+            <h2 id="modal-project-title" data-i18n="modal.default">Judul Proyek</h2>
+            <div id="modal-project-desc" class="modal-body-text"></div>
+        </div>
+    </div>
+
+    <!-- Lightbox Sertifikat -->
+    <div class="cert-lightbox" id="cert-lightbox" role="dialog" aria-label="Pratinjau sertifikat" data-i18n-attr="aria-label:lb.label">
+        <button type="button" class="cert-lightbox-close" aria-label="Tutup pratinjau" data-i18n-attr="aria-label:lb.close">&times;</button>
+        <img src="" alt="Sertifikat diperbesar" data-i18n-attr="alt:lb.alt">
+    </div>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+    <script src="i18n.js"></script>
+    <script type="module" src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.esm.js"></script>
+    <script nomodule src="https://unpkg.com/ionicons@5.5.2/dist/ionicons/ionicons.js"></script>
+    <script>
+        (function () {
+            var box = document.getElementById('cert-lightbox');
+            var img = box.querySelector('img');
+            function close() { box.classList.remove('open'); }
+            document.querySelectorAll('.certificate-thumb').forEach(function (btn) {
+                btn.addEventListener('click', function () {
+                    img.src = btn.dataset.full;
+                    box.classList.add('open');
+                });
+            });
+            box.addEventListener('click', close);
+            document.addEventListener('keydown', function (e) { if (e.key === 'Escape') close(); });
+            document.getElementById('year').textContent = new Date().getFullYear();
+            document.getElementById('theme-toggle').addEventListener('click', function () {
+                var next = document.documentElement.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+                document.documentElement.setAttribute('data-theme', next);
+                try { localStorage.setItem('theme', next); } catch (e) {}
+            });
+        })();
+    </script>
+</body>
+</html>
